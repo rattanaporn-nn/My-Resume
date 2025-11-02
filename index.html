@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <style>
+    body {
+      font-family: "Prompt", sans-serif;
+      margin: 0;
+      background-color: #f0f8ff; /* ฟ้าอ่อน */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #b3e5fc;
+      padding: 10px 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #0277bd;
+      font-size: 1.5em;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #0277bd;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #01579b;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background-color: #0277bd;
+      margin: 4px;
+      transition: 0.3s;
+    }
+
+    /* Section */
+    .section {
+      padding: 50px 10%;
+      background: #ffffffcc;
+      border-radius: 10px;
+      margin: 20px auto;
+      max-width: 900px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .section h2 {
+      color: #01579b;
+      border-bottom: 2px solid #81d4fa;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+
+    /* Profile Section */
+    .profile-img {
+      display: block;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 20px auto 10px;
+      border: 4px solid #81d4fa;
+    }
+
+    .profile-name {
+      text-align: center;
+      font-size: 2em;
+      font-weight: 700;
+      color: #01579b;
+      margin-bottom: 10px;
+    }
+
+    .profile-info {
+      text-align: center;
+      color: #444;
+      font-size: 1.1em;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #b3e5fc;
+      color: #01579b;
+      margin-top: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #e1f5fe;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo">My Resume</h1>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <img src="01.png" alt="Profile Photo" class="profile-img">
+    <h1 class="profile-name">รัตนาภรณ์ วรรณศรี</h1>
+    <p class="profile-info">สาขาวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์<br>
+    คณะวิศวกรรมศาสตร์และเทคโนโลยี (<a href="http://pim.ac.th" target="_blank">pim.ac.th</a>)</p>
+  </section>
+
+  <!-- About Me -->
+  <section id="education" class="section">
+    <h2>About Me</h2>
+    <p>ดิฉันเชื่อว่าความรู้ด้าน AI และระบบอัตโนมัติสามารถเปลี่ยนโลกการทำงานในอุตสาหกรรมได้อย่างแท้จริง 
+      ดิฉันหลงใหลในการเขียนโปรแกรมเพื่อให้เครื่องจักรสามารถคิดและทำงานได้ด้วยตัวเอง 
+      พร้อมทั้งชอบใช้เวลาว่างในการเรียนรู้การสร้างเกม 3D เพื่อฝึกการออกแบบเชิงตรรกะและความคิดสร้างสรรค์</p>
+  </section>
+
+  <!-- Education -->
+  <section id="experience" class="section">
+    <h2>Education</h2>
+    <ul>
+      <li>2024 - ปัจจุบัน: วิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์</li>
+      <li>2021 - 2023: วิทยาลัยเทคนิคสระบุรี</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>HTML, CSS</li>
+      <li>PLC</li>
+      <li>Unreal Engine</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <ol>
+      <li>อีเมล: <a href="mailto:wannarattanaporn@gmail.com">wannarattanaporn@gmail.com</a></li>
+      <li>โทรศัพท์: 096-205-6431</li>
+      <li>ที่อยู่: กรุงเทพมหานคร</li>
+      <li>Facebook: <a href="https://www.facebook.com/rattanaporn.wannasri?locale=th_TH" target="_blank">Ann Rattanaporn</a></li>
+      <li>GitHub: <a href="https://github.com/" target="_blank">GitHub</a></li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>© 2025 My Resume | Designed by Me</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
